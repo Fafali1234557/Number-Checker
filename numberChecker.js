@@ -20,12 +20,17 @@ function isZero(number){
     if (number === 0){
         return true;
     }
-    return false;
+    else{
+        return false;
+    }
 }
 
 function isEven(number){
     if (number % 2 === 0){
         return true;
+    }
+    else{
+        return false;
     }
 }
 
