@@ -32,3 +32,4 @@ function describeNumber(number){
    }
        
 }
+describeNumber(5);
