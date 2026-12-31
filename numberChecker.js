@@ -2,18 +2,21 @@ function isPositive(number){
     if (number > 0) {
         return true;
     }
+    return false;
 }
 
 function isNegative(number){
     if (number < 0){
         return true;    
     }
+    return false;
 }
 
 function isZero(number){
     if (number === 0){
         return true;
     }
+    return false;
 }
 
 function isEven(number){
@@ -32,4 +35,7 @@ function describeNumber(number){
    }
        
 }
-describeNumber(5);
+console.log(describeNumber(8));
+console.log(describeNumber(-3));
+console.log(describeNumber(0));
+console.log(describeNumber(7));
