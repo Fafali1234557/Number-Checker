@@ -2,14 +2,18 @@ function isPositive(number){
     if (number > 0) {
         return true;
     }
+    else{
     return false;
+    }
 }
 
 function isNegative(number){
     if (number < 0){
         return true;    
     }
-    return false;
+    else{
+        return false;
+    }
 }
 
 function isZero(number){
