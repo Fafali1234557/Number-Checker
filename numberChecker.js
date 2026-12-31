@@ -23,13 +23,6 @@ function isEven(number){
 }
 
 function describeNumber(number){
-    if (isPositive(number)){
-        return "positive";
-    }   
-    if (isNegative(number)){
-        return "negative";
-    }
-    if (isZero(number)){
-        return "zero";
-    }   
+   
+       
 }
